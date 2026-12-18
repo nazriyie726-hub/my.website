@@ -1,0 +1,1549 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DUNIA HAIWAN: Kenali Haiwan dan Habitatnya (Tahun 1)</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Fredoka:wght@400;500;600;700&display=swap');
+    
+    body {
+      font-family: 'Fredoka', cursive, sans-serif;
+      user-select: none;
+      transition: all 0.3s ease;
+    }
+    .font-baloo {
+      font-family: 'Baloo Bhaijaan 2', 'Fredoka', cursive, sans-serif !important;
+    }
+
+    /* Extra Large Kid-Friendly Reading Mode */
+    .text-large-mode p,
+    .text-large-mode li,
+    .text-large-mode span.readable-text {
+      font-size: 1.125rem !important;
+      line-height: 1.75 !important;
+    }
+    .text-large-mode h2 {
+      font-size: 1.85rem !important;
+    }
+    .text-large-mode h3 {
+      font-size: 1.5rem !important;
+    }
+    .text-large-mode h4 {
+      font-size: 1.25rem !important;
+    }
+
+    /* Warm Nature & Wood Brown Accents */
+    .bg-wood-warm {
+      background: linear-gradient(135deg, #fef3c7 0%, #fde68a 45%, #f5e6d3 100%);
+    }
+    .border-wood {
+      border-color: #b45309;
+    }
+    .text-wood {
+      color: #78350f;
+    }
+
+    /* Animal Movement Animations */
+    @keyframes animal-hop {
+      0%, 100% { transform: translateY(0) scale(1); }
+      35% { transform: translateY(-20px) scale(1.12) rotate(-6deg); }
+      65% { transform: translateY(-6px) scale(1.05) rotate(4deg); }
+    }
+    @keyframes animal-fly {
+      0%, 100% { transform: translate(0, 0) rotate(0deg) scale(1); }
+      25% { transform: translate(12px, -16px) rotate(-10deg) scale(1.1); }
+      50% { transform: translate(0, -24px) rotate(8deg) scale(1.14); }
+      75% { transform: translate(-12px, -12px) rotate(-6deg) scale(1.08); }
+    }
+    @keyframes animal-swim {
+      0%, 100% { transform: translateX(0) rotate(0deg); }
+      25% { transform: translateX(-14px) translateY(-5px) rotate(-8deg); }
+      50% { transform: translateX(14px) translateY(4px) rotate(8deg); }
+      75% { transform: translateX(-8px) translateY(-3px) rotate(-4deg); }
+    }
+    @keyframes animal-prowl {
+      0%, 100% { transform: translateX(0) scale(1); }
+      25% { transform: translateX(-10px) rotate(-5deg) scale(1.08); }
+      50% { transform: translateX(12px) rotate(5deg) scale(1.12); }
+      75% { transform: translateX(-6px) rotate(-3deg) scale(1.06); }
+    }
+    @keyframes animal-stomp {
+      0%, 100% { transform: translateY(0) rotate(0deg) scale(1); }
+      25% { transform: translateY(-6px) rotate(-4deg) scale(1.08); }
+      50% { transform: translateY(2px) rotate(4deg) scale(1.12); }
+      75% { transform: translateY(-4px) rotate(-2deg) scale(1.06); }
+    }
+
+    .anim-hop { animation: animal-hop 0.85s ease-in-out 2; }
+    .anim-fly { animation: animal-fly 1.1s ease-in-out 2; }
+    .anim-swim { animation: animal-swim 1.1s ease-in-out 2; }
+    .anim-prowl { animation: animal-prowl 0.9s ease-in-out 2; }
+    .anim-stomp { animation: animal-stomp 0.9s ease-in-out 2; }
+
+    .idle-float { animation: gentle-sway 3.8s ease-in-out infinite; display: inline-block; }
+    
+    /* Garden Flying Animations */
+    @keyframes fly-butterfly-1 {
+      0% { transform: translate(0, 0) rotate(0deg) scale(1); }
+      25% { transform: translate(130px, -45px) rotate(18deg) scale(1.15); }
+      50% { transform: translate(270px, 25px) rotate(-12deg) scale(0.9); }
+      75% { transform: translate(150px, 85px) rotate(22deg) scale(1.1); }
+      100% { transform: translate(0, 0) rotate(0deg) scale(1); }
+    }
+
+    @keyframes fly-butterfly-2 {
+      0% { transform: translate(0, 0) rotate(0deg); }
+      30% { transform: translate(-150px, -70px) rotate(-22deg); }
+      60% { transform: translate(-300px, 15px) rotate(18deg); }
+      85% { transform: translate(-120px, 55px) rotate(-12deg); }
+      100% { transform: translate(0, 0) rotate(0deg); }
+    }
+
+    @keyframes buzz-bee {
+      0% { transform: translate(0, 0) rotate(0deg); }
+      20% { transform: translate(35px, -25px) rotate(15deg); }
+      40% { transform: translate(70px, 12px) rotate(-10deg); }
+      60% { transform: translate(45px, 35px) rotate(12deg); }
+      80% { transform: translate(15px, 18px) rotate(-15deg); }
+      100% { transform: translate(0, 0) rotate(0deg); }
+    }
+
+    @keyframes gentle-sway {
+      0%, 100% { transform: rotate(-3deg); }
+      50% { transform: rotate(3deg); }
+    }
+
+    @keyframes pulse-ring {
+      0% { transform: scale(0.95); opacity: 0.8; }
+      50% { transform: scale(1.15); opacity: 0.4; }
+      100% { transform: scale(0.95); opacity: 0.8; }
+    }
+
+    @keyframes wand-tap {
+      0%, 100% { transform: rotate(10deg) translate(0, 0); }
+      50% { transform: rotate(-15deg) translate(-4px, -6px); }
+    }
+
+    @keyframes teaching-glow {
+      0%, 100% { box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.4), 0 10px 15px -3px rgba(0, 0, 0, 0.1); }
+      50% { box-shadow: 0 0 0 8px rgba(236, 72, 153, 0.6), 0 20px 25px -5px rgba(0, 0, 0, 0.15); }
+    }
+
+    @keyframes soundwave {
+      0%, 100% { height: 4px; }
+      50% { height: 16px; }
+    }
+    .wave-bar-1 { animation: soundwave 0.8s infinite ease-in-out; }
+    .wave-bar-2 { animation: soundwave 0.6s infinite ease-in-out 0.2s; }
+    .wave-bar-3 { animation: soundwave 0.9s infinite ease-in-out 0.4s; }
+    .wave-bar-4 { animation: soundwave 0.7s infinite ease-in-out 0.1s; }
+
+    .animate-butterfly-1 { animation: fly-butterfly-1 13s ease-in-out infinite; }
+    .animate-butterfly-2 { animation: fly-butterfly-2 15s ease-in-out infinite; }
+    .animate-buzz-bee { animation: buzz-bee 7s ease-in-out infinite; }
+    .animate-sway { animation: gentle-sway 4s ease-in-out infinite; transform-origin: bottom center; }
+    .animate-pulse-ring { animation: pulse-ring 2.5s infinite ease-in-out; }
+    .animate-wand { animation: wand-tap 1.2s infinite ease-in-out; }
+
+    /* Active Content Being Taught Spotlight */
+    .teaching-spotlight {
+      animation: teaching-glow 2s infinite ease-in-out !important;
+      border-color: #f59e0b !important;
+      background-color: #fffbeb !important;
+      transform: scale(1.02);
+      transition: all 0.3s ease;
+      z-index: 30;
+      position: relative;
+    }
+
+    /* Live Pedagogical Pointer Container */
+    #ustazah-live-pointer {
+      transition: top 0.4s cubic-bezier(0.16, 1, 0.3, 1), left 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
+    }
+    
+    .btn-3d {
+      transition: all 0.15s ease;
+      box-shadow: 0 4px 0 rgba(0,0,0,0.18);
+    }
+    .btn-3d:active {
+      transform: translateY(3px);
+      box-shadow: 0 1px 0 rgba(0,0,0,0.18);
+    }
+
+    /* Ustazah Agent Widget Positioning */
+    .ustazah-float-pos {
+      position: fixed;
+      bottom: 1.25rem;
+      right: 1.25rem;
+      z-index: 45;
+    }
+    html[dir="rtl"] .ustazah-float-pos {
+      right: auto;
+      left: 1.25rem;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: rgba(240, 240, 240, 0.7);
+      border-radius: 8px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #10b981;
+      border-radius: 8px;
+    }
+
+    /* Active Reading Highlight for Tilawah Letters */
+    .letter-reading-active {
+      background: linear-gradient(135deg, #fef08a 0%, #fde047 50%, #facc15 100%) !important;
+      border-color: #ca8a04 !important;
+      color: #713f12 !important;
+      transform: scale(1.15) !important;
+      box-shadow: 0 10px 25px -5px rgba(234, 179, 8, 0.6), 0 0 20px rgba(250, 204, 21, 0.7) !important;
+      z-index: 30 !important;
+      animation: pulse-pop 0.6s infinite alternate ease-in-out !important;
+    }
+    .letter-reading-active span.font-amiri {
+      color: #713f12 !important;
+      font-weight: 900 !important;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.15) !important;
+    }
+    @keyframes pulse-pop {
+      0% { transform: scale(1.12); }
+      100% { transform: scale(1.18); }
+    }
+
+    /* Unit 1 Hijaiyyah Letters Cascading Pop-In Animation */
+    @keyframes letterPopIn {
+      0% {
+        opacity: 0;
+        transform: scale(0.2) translateY(28px) rotate(-6deg);
+        filter: blur(4px);
+      }
+      65% {
+        opacity: 1;
+        transform: scale(1.18) translateY(-5px) rotate(2deg);
+        filter: blur(0);
+        box-shadow: 0 0 18px rgba(16, 185, 129, 0.45), 0 8px 16px rgba(0, 0, 0, 0.08);
+      }
+      85% {
+        transform: scale(0.96) translateY(2px) rotate(-1deg);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1) translateY(0) rotate(0);
+        filter: blur(0);
+      }
+    }
+    .letter-card-pop {
+      opacity: 0;
+      animation: letterPopIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+      will-change: transform, opacity;
+    }
+    .letter-card-pop:hover {
+      transform: scale(1.08) translateY(-2px) !important;
+      box-shadow: 0 8px 18px rgba(16, 185, 129, 0.25) !important;
+    }
+    .letter-card-pop:active {
+      transform: scale(0.95) !important;
+    }
+
+    /* ======================================================== */
+    /* LESSON PARTS STAGGERED APPEARANCE ANIMATIONS            */
+    /* (For Bacaan, Hafazan & Kefahaman)                        */
+    /* ======================================================== */
+    @keyframes lessonCardPopIn {
+      0% {
+        opacity: 0;
+        transform: translateY(24px) scale(0.94);
+        filter: blur(3px);
+      }
+      65% {
+        opacity: 1;
+        transform: translateY(-4px) scale(1.015);
+        filter: blur(0);
+        box-shadow: 0 10px 22px rgba(16, 185, 129, 0.18), 0 4px 10px rgba(0, 0, 0, 0.05);
+      }
+      85% {
+        transform: translateY(1px) scale(0.995);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+      }
+    }
+    .lesson-card-pop {
+      opacity: 0;
+      animation: lessonCardPopIn 0.52s cubic-bezier(0.34, 1.45, 0.64, 1) forwards;
+      will-change: transform, opacity;
+    }
+    .lesson-card-pop:hover {
+      transform: translateY(-2px) scale(1.008) !important;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    /* 12 Keratan Epal Hijau Cascading Pop-In */
+    @keyframes epalGridPopIn {
+      0% {
+        opacity: 0;
+        transform: scale(0.3) translateY(24px) rotate(-4deg);
+        filter: blur(4px);
+      }
+      65% {
+        opacity: 1;
+        transform: scale(1.1) translateY(-4px) rotate(2deg);
+        filter: blur(0);
+        box-shadow: 0 12px 24px rgba(16, 185, 129, 0.35);
+      }
+      85% {
+        transform: scale(0.98) translateY(2px) rotate(-1deg);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1) translateY(0) rotate(0);
+        filter: blur(0);
+      }
+    }
+    .epal-card-pop {
+      opacity: 0;
+      animation: epalGridPopIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+      will-change: transform, opacity;
+    }
+
+    /* Kefahaman Side Panels Slide & Pop */
+    @keyframes panelSlidePop {
+      0% {
+        opacity: 0;
+        transform: translateX(25px) scale(0.96);
+        filter: blur(2px);
+      }
+      70% {
+        opacity: 1;
+        transform: translateX(-3px) scale(1.01);
+        filter: blur(0);
+      }
+      100% {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+      }
+    }
+    .panel-slide-pop {
+      opacity: 0;
+      animation: panelSlidePop 0.55s cubic-bezier(0.34, 1.4, 0.64, 1) forwards;
+      will-change: transform, opacity;
+    }
+
+    /* Bullet items cascade */
+    @keyframes bulletSlideIn {
+      0% {
+        opacity: 0;
+        transform: translateX(16px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+    .bullet-item-pop {
+      opacity: 0;
+      animation: bulletSlideIn 0.4s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+      will-change: transform, opacity;
+    }
+
+    /* Hafazan Tikrar Flower Buttons Stagger */
+    @keyframes flowerPopIn {
+      0% {
+        opacity: 0;
+        transform: scale(0.2) rotate(-20deg);
+      }
+      70% {
+        opacity: 1;
+        transform: scale(1.25) rotate(10deg);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1) rotate(0);
+      }
+    }
+    .flower-btn-pop {
+      opacity: 0;
+      animation: flowerPopIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+      will-change: transform, opacity;
+    }
+    #ustazah-guidance-card {
+      display: none !important;
+    }
+  
+    /* Kid-Friendly Quranic Ayah Number in a Circle */
+    .font-baloo {
+      font-family: 'Baloo Bhaijaan 2', 'Fredoka', cursive, sans-serif !important;
+    }
+    .quran-ayah-circle,
+    .jawi-mode .quran-ayah-circle {
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      width: 2.15rem !important;
+      height: 2.15rem !important;
+      min-width: 2.15rem !important;
+      min-height: 2.15rem !important;
+      margin: 0 0.35rem !important;
+      vertical-align: middle !important;
+      border-radius: 9999px !important;
+      background: radial-gradient(circle at 35% 35%, #fffdf0 0%, #fef3c7 60%, #fde68a 100%) !important;
+      border: 2.5px solid #f59e0b !important;
+      box-shadow: 0 2px 5px rgba(245, 158, 11, 0.3), inset 0 1px 2px rgba(255, 255, 255, 0.9) !important;
+      color: #78350f !important;
+      font-family: 'Baloo Bhaijaan 2', 'Fredoka', cursive, sans-serif !important;
+      font-weight: 800 !important;
+      font-size: 1.15rem !important;
+      line-height: 1 !important;
+      text-align: center !important;
+      direction: ltr !important;
+      transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+      user-select: none !important;
+      position: relative !important;
+    }
+    .quran-ayah-circle::after,
+    .jawi-mode .quran-ayah-circle::after {
+      content: '';
+      position: absolute;
+      inset: 2px;
+      border-radius: 9999px;
+      border: 1px dashed rgba(217, 119, 6, 0.55);
+      pointer-events: none;
+    }
+    .quran-ayah-circle:hover,
+    .jawi-mode .quran-ayah-circle:hover {
+      transform: scale(1.15) rotate(5deg) !important;
+      border-color: #10b981 !important;
+      color: #065f46 !important;
+      box-shadow: 0 4px 8px rgba(16, 185, 129, 0.35) !important;
+    }
+
+  
+    /* Interactive Clickable Verses & External MP3 Link Styles */
+    .verse-card-container {
+      cursor: pointer;
+      position: relative;
+      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .verse-card-container:hover {
+      box-shadow: 0 4px 14px rgba(16, 185, 129, 0.18);
+    }
+    .verse-playing {
+      border-color: #10b981 !important;
+      background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%) !important;
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.45), 0 6px 18px rgba(16, 185, 129, 0.25) !important;
+      transform: scale(1.012);
+    }
+    .verse-playing .quran-ayah-circle {
+      border-color: #10b981 !important;
+      color: #065f46 !important;
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.5) !important;
+      animation: pulse-pop 0.8s infinite alternate !important;
+    }
+    .external-mp3-link {
+      transition: all 0.2s ease;
+      cursor: pointer;
+      user-select: none;
+    }
+    .external-mp3-link:hover {
+      transform: scale(1.08);
+    }
+
+  
+    /* ======================================================== */
+    /* REAL-TIME QURANIC WORD-BY-WORD KARAOKE HIGHLIGHTING     */
+    /* ======================================================== */
+    .karaoke-word {
+      display: inline-block;
+      padding: 1px 5px;
+      margin: 0 1.5px;
+      border-radius: 10px;
+      transition: all 0.16s cubic-bezier(0.34, 1.56, 0.64, 1);
+      position: relative;
+    }
+    .karaoke-word.karaoke-active {
+      background: linear-gradient(135deg, #fef08a 0%, #fde047 100%) !important;
+      color: #713f12 !important;
+      transform: scale(1.18) translateY(-3px);
+      box-shadow: 0 4px 14px rgba(234, 179, 8, 0.45), 0 0 0 2px #eab308 !important;
+      font-weight: 900 !important;
+      z-index: 20;
+    }
+    .karaoke-word.karaoke-active span {
+      color: #713f12 !important;
+    }
+    .karaoke-word.karaoke-past {
+      color: #047857;
+      opacity: 0.95;
+    }
+
+  </style>
+</head>
+<body class="bg-gradient-to-b from-sky-200 via-emerald-100 to-amber-100 min-h-screen text-slate-800 relative overflow-x-hidden pb-24">
+
+  <!-- Confetti Canvas -->
+  <canvas id="confetti-canvas" class="fixed inset-0 pointer-events-none z-50"></canvas>
+
+  <!-- Floating Nature & Animal Critters -->
+  <div class="fixed top-8 left-10 pointer-events-none z-10 opacity-75 animate-butterfly-1 text-3xl">🦋</div>
+  <div class="fixed top-24 right-12 pointer-events-none z-10 opacity-75 animate-butterfly-2 text-3xl">🐦</div>
+  <div class="fixed top-36 left-1/3 pointer-events-none z-10 opacity-75 animate-buzz-bee text-2xl">🐝</div>
+
+  <!-- Main App Shell -->
+  <div class="max-w-5xl mx-auto px-2.5 sm:px-6 pt-2">
+
+    <!-- Large Reading Mode Banner (Shown when Extra Large Text is active) -->
+    <div id="large-mode-indicator" class="hidden w-full text-center py-1.5 px-3 bg-gradient-to-r from-emerald-600 via-sky-600 to-amber-600 text-white text-xs sm:text-sm font-bold rounded-xl shadow-sm border border-emerald-300 mb-1.5">
+      🔍 Mod Tulisan Besar Diaktifkan — Mudah Dibaca Untuk Murid Tahun 1! 📖
+    </div>
+
+    <!-- ULTRA SPACE-SAVING SINGLE COMPACT HEADER -->
+    <header class="bg-white/95 backdrop-blur-md rounded-2xl px-3 py-2 sm:py-2.5 shadow-md border-3 border-emerald-400 sticky top-1 z-40 transition-all flex flex-wrap items-center justify-between gap-2">
+      
+      <!-- Left Side: Interactive Owl Mascot 🦉 + Title & Subtitle -->
+      <div class="flex items-center gap-2 sm:gap-3 min-w-0 flex-1">
+        <!-- Clickable Owl Mascot -->
+        <button onclick="touchMascot()" class="btn-3d w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-gradient-to-tr from-amber-300 via-yellow-100 to-emerald-200 flex items-center justify-center text-2xl sm:text-3xl shadow-xs border-2 border-amber-500 hover:scale-110 active:scale-95 transition-all flex-shrink-0 relative group" title="Tepuk Burung Hantu Bijak!">
+          <span class="animate-sway">🦉</span>
+          <span class="absolute -bottom-0.5 -right-0.5 w-3 h-3 rounded-full bg-emerald-500 border border-white"></span>
+        </button>
+
+        <!-- App Title & Subtitle -->
+        <div class="min-w-0 flex-1">
+          <div class="flex items-center gap-1.5 leading-tight flex-wrap">
+            <h1 id="top-title-text" class="text-sm sm:text-base md:text-lg font-black text-emerald-950 tracking-tight truncate">
+              DUNIA HAIWAN
+            </h1>
+            <span class="text-sm sm:text-base hidden sm:inline">🌿</span>
+            <span class="inline-flex items-center gap-1 bg-gradient-to-r from-amber-500 to-amber-700 text-white font-black text-xs sm:text-sm px-2.5 py-0.5 rounded-full shadow-xs border border-white tracking-wide">
+              <span>🌟</span> <span id="top-grade-text">TAHUN 1</span>
+            </span>
+          </div>
+          <p id="header-badge-text" class="text-[11px] sm:text-xs font-bold text-amber-800 truncate mt-0.5">
+            Kenali Haiwan di Sekeliling Kita • Habitat Darat, Air &amp; Udara
+          </p>
+        </div>
+      </div>
+
+      <!-- Hidden hook elements for backward compatibility -->
+      <span id="mascot-speech" class="hidden"></span>
+      <span id="mascot-touch-hint" class="hidden">Tepuk Saya!</span>
+      <span id="header-main-title" class="hidden">DUNIA HAIWAN: Kenali Haiwan dan Habitatnya</span>
+
+      <!-- Right Side: Text Size Switcher + PDF Link + Gamification Chips -->
+      <div class="flex items-center gap-1 sm:gap-1.5 flex-shrink-0 flex-wrap">
+        <!-- Text Size Switcher -->
+        <div class="flex items-center bg-amber-50 p-0.5 rounded-xl border border-amber-400 shadow-2xs">
+          <span id="script-label" class="text-[10px] font-extrabold text-amber-900 px-1 hidden md:inline">Tulisan:</span>
+          <button id="btn-text-standard" onclick="setTextMode('standard')" class="px-2 py-0.5 rounded-lg text-[11px] font-extrabold transition-all bg-emerald-600 text-white shadow-2xs">
+            🔤 Biasa
+          </button>
+          <button id="btn-text-besar" onclick="setTextMode('besar')" class="px-2 py-0.5 rounded-lg text-[11px] font-extrabold transition-all text-slate-700 hover:bg-amber-100">
+            🔍 Besar+
+          </button>
+        </div>
+
+        <!-- Direct Link to Reference Animal PDF -->
+        <a href="IMG_3425.pdf" target="_blank" rel="noopener noreferrer" class="btn-3d flex items-center gap-1 bg-sky-600 hover:bg-sky-700 text-white px-2.5 py-1 rounded-xl border border-sky-700 text-[11px] font-extrabold shadow-2xs transition-all" title="Buka Buku Rujukan Bergambar Haiwan (IMG_3425.pdf)">
+          <span>📖</span>
+          <span class="hidden sm:inline">Buku PDF</span>
+        </a>
+
+        <!-- 🐾 Animals Collected Count -->
+        <div class="flex items-center gap-1 bg-emerald-50 px-2 py-0.5 rounded-xl border border-emerald-400 shadow-2xs" title="Haiwan Dikumpul">
+          <span class="text-sm">🐾</span>
+          <span id="fruit-counter" class="text-xs font-extrabold text-emerald-900 leading-none">0</span>
+          <span id="label-fruits-count" class="text-[10px] font-bold text-emerald-700 hidden lg:inline leading-none">Haiwan</span>
+        </div>
+
+        <!-- ⭐ Stars Count -->
+        <div class="flex items-center gap-1 bg-amber-50 px-2 py-0.5 rounded-xl border border-amber-400 shadow-2xs" title="Bintang">
+          <span class="text-sm">⭐</span>
+          <span id="star-counter" class="text-xs font-extrabold text-amber-900 leading-none">0</span>
+          <span id="label-stars-count" class="text-[10px] font-bold text-amber-700 hidden lg:inline leading-none">Bintang</span>
+        </div>
+
+        <!-- 🏆 Trophy Badge -->
+        <div class="hidden sm:flex items-center gap-1 bg-yellow-50 px-2 py-0.5 rounded-xl border border-yellow-400 shadow-2xs" title="Penjelajah Alam">
+          <span class="text-sm">🏆</span>
+          <span id="label-badge" class="text-[10px] font-extrabold text-amber-900 leading-none">Penjelajah</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- SECTION NAVIGATION TABS (Compact Slim Row, Distinct Nature Colors) -->
+    <nav class="mt-2 grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-1.5 sm:gap-2">
+      <!-- Tab 0: Utama / Kulit Hadapan -->
+      <button id="tab-welcome" onclick="switchTab('welcome')" class="tab-btn btn-3d py-2 px-2.5 rounded-xl flex items-center justify-center gap-1.5 font-extrabold text-xs sm:text-sm transition-all bg-emerald-600 text-white border-2 border-emerald-700 shadow-sm">
+        <span>🏡</span>
+        <span id="tab-text-welcome">Utama</span>
+      </button>
+
+      <!-- Tab 1: 7 Unit Haiwan -->
+      <button id="tab-tilawah" onclick="switchTab('tilawah')" class="tab-btn btn-3d py-2 px-2.5 rounded-xl flex items-center justify-center gap-1.5 font-extrabold text-xs sm:text-sm transition-all bg-white text-slate-800 border-2 border-emerald-400 hover:bg-emerald-100">
+        <span>📚</span>
+        <span id="tab-text-tilawah">7 Unit</span>
+      </button>
+
+      <!-- Tab 2: Kenali Habitat & Padankan -->
+      <button id="tab-bacaan" onclick="switchTab('bacaan')" class="tab-btn btn-3d py-2 px-2.5 rounded-xl flex items-center justify-center gap-1.5 font-extrabold text-xs sm:text-sm transition-all bg-white text-slate-800 border-2 border-sky-400 hover:bg-sky-100">
+        <span>🏞️</span>
+        <span id="tab-text-bacaan">Habitat</span>
+      </button>
+
+      <!-- Tab 3: Bunyi & Gerak Haiwan -->
+      <button id="tab-hafazan" onclick="switchTab('hafazan')" class="tab-btn btn-3d py-2 px-2.5 rounded-xl flex items-center justify-center gap-1.5 font-extrabold text-xs sm:text-sm transition-all bg-white text-slate-800 border-2 border-amber-400 hover:bg-amber-100">
+        <span>🔊</span>
+        <span id="tab-text-hafazan">Bunyi &amp; Gerak</span>
+      </button>
+
+      <!-- Tab 4: Makanan & Kitaran Hidup -->
+      <button id="tab-kefahaman" onclick="switchTab('kefahaman')" class="tab-btn btn-3d py-2 px-2.5 rounded-xl flex items-center justify-center gap-1.5 font-extrabold text-xs sm:text-sm transition-all bg-white text-slate-800 border-2 border-amber-700 hover:bg-amber-50">
+        <span>🥗</span>
+        <span id="tab-text-kefahaman">Makanan &amp; Hidup</span>
+      </button>
+
+      <!-- Tab 5: Kumpul Mengikut Habitat -->
+      <button id="tab-dusun" onclick="switchTab('dusun')" class="tab-btn btn-3d py-2 px-2.5 rounded-xl flex items-center justify-center gap-1.5 font-extrabold text-xs sm:text-sm transition-all bg-white text-slate-800 border-2 border-lime-500 hover:bg-lime-100">
+        <span>🧺</span>
+        <span id="tab-text-dusun">Kumpul Haiwan</span>
+      </button>
+
+      <!-- Tab 6: Kuiz Bintang -->
+      <button id="tab-kuiz" onclick="switchTab('kuiz')" class="tab-btn btn-3d py-2 px-2.5 rounded-xl flex items-center justify-center gap-1.5 font-extrabold text-xs sm:text-sm transition-all bg-white text-slate-800 border-2 border-indigo-400 hover:bg-indigo-100">
+        <span>⭐</span>
+        <span id="tab-text-kuiz">Kuiz Bintang</span>
+      </button>
+    </nav>
+
+    <!-- MAIN APP CONTENT PANELS -->
+    <main class="mt-3">
+
+      <!-- ======================================================== -->
+      <!-- TAB 0: KULIT HADAPAN / UTAMA (DUNIA HAIWAN)               -->
+      <!-- ======================================================== -->
+      <section id="content-welcome" class="tab-content space-y-5">
+        
+        <!-- Hero Welcome Nature & Forest Banner (Kulit Hadapan) -->
+        <div class="relative overflow-hidden rounded-3xl p-6 sm:p-8 bg-gradient-to-r from-emerald-100 via-yellow-50 to-sky-100 border-4 border-emerald-400 shadow-xl">
+          <!-- Background Forest & Animal Critters -->
+          <span class="absolute -top-3 -right-3 text-7xl opacity-20 pointer-events-none select-none">🌳</span>
+          <span class="absolute -bottom-4 -left-3 text-7xl opacity-20 pointer-events-none select-none">🌿</span>
+          <span class="absolute top-1/2 right-10 text-5xl opacity-30 pointer-events-none select-none animate-bounce">🦋</span>
+
+          <div class="relative z-10 flex flex-col md:flex-row items-center gap-6 text-center md:text-left">
+            <!-- Animated Forest Mascot Avatar Badge -->
+            <div class="relative group cursor-pointer flex-shrink-0" onclick="playWelcomeAudio()" title="Klik untuk dengar ucapan selamat datang!">
+              <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-3xl bg-gradient-to-tr from-amber-500 via-yellow-300 to-emerald-400 p-1.5 shadow-lg transform group-hover:scale-105 transition-all">
+                <div class="w-full h-full rounded-2xl bg-white flex flex-col items-center justify-center relative overflow-hidden border-2 border-amber-300">
+                  <span class="text-6xl sm:text-7xl animate-sway">🦁</span>
+                  <span class="text-xs font-black text-amber-800 -mt-1">DUNIA HAIWAN</span>
+                </div>
+              </div>
+              <span class="absolute -top-1 -right-1 w-7 h-7 rounded-full bg-emerald-500 text-white flex items-center justify-center text-sm font-bold border-2 border-white shadow-xs animate-ping">
+                ✨
+              </span>
+            </div>
+
+            <!-- Welcome Text & Slogan (Kulit Hadapan) -->
+            <div class="flex-1 space-y-2.5">
+              <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-emerald-200 via-yellow-100 to-sky-200 border-2 border-emerald-500 text-emerald-950 text-sm sm:text-base font-black shadow-sm flex-wrap justify-center">
+                <span class="text-base sm:text-lg">🌿</span>
+                <span id="welcome-badge-text">Buku Digital Pendidikan • Kulit Hadapan</span>
+                <span id="welcome-badge-grade" class="bg-amber-700 text-white px-2.5 py-0.5 rounded-lg text-xs sm:text-sm font-black shadow-xs tracking-wider">TAHUN 1</span>
+              </div>
+              
+              <h2 id="welcome-main-title" class="text-2xl sm:text-4xl font-black text-emerald-950 tracking-tight leading-tight">
+                DUNIA HAIWAN: Kenali Haiwan dan Habitatnya 🐾
+              </h2>
+
+              <p class="text-base sm:text-lg font-extrabold text-amber-800">
+                ✨ Kenali Haiwan di Sekeliling Kita (Darat, Air &amp; Udara) ✨
+              </p>
+              
+              <p id="welcome-main-subtitle" class="text-sm sm:text-base text-slate-700 font-semibold leading-relaxed max-w-2xl readable-text">
+                Jom terokai alam haiwan yang ceria bersama Cikgu Rimba! Belajar ciri-ciri haiwan, tempat tinggal, makanan, bunyi haiwan, kitaran hidup, serta bermain permainan padankan gambar dan kuiz bintang.
+              </p>
+
+              <!-- Action Buttons -->
+              <div class="pt-2 flex flex-wrap items-center justify-center md:justify-start gap-2.5">
+                <!-- Listen to Welcome Voice Button -->
+                <button onclick="playWelcomeAudio()" class="btn-3d py-2.5 px-4 rounded-2xl bg-amber-500 hover:bg-amber-600 text-white font-extrabold text-sm sm:text-base shadow-md flex items-center gap-2 hover:scale-105 active:scale-95 transition-all">
+                  <span class="text-lg">🎙️</span>
+                  <span id="btn-welcome-voice-text">Dengar Ucapan Cikgu Rimba</span>
+                  <span class="animate-pulse">🔊</span>
+                </button>
+
+                <!-- Start Learning Button -->
+                <button onclick="switchTab('tilawah')" class="btn-3d py-2.5 px-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm sm:text-base shadow-md flex items-center gap-2 hover:scale-105 active:scale-95 transition-all">
+                  <span class="text-lg">🚀</span>
+                  <span id="btn-welcome-start-text">Terus Mula Belajar!</span>
+                  <span>🐾</span>
+                </button>
+
+                <!-- Direct PDF Reference Button -->
+                <a href="IMG_3425.pdf" target="_blank" rel="noopener noreferrer" class="btn-3d py-2.5 px-4 rounded-2xl bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-sm sm:text-base shadow-md flex items-center gap-2 hover:scale-105 active:scale-95 transition-all">
+                  <span class="text-lg">📖</span>
+                  <span>Buka Buku Haiwan (PDF)</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5 CORE GRAPHICAL FEATURES SHOWCASE -->
+        <div class="bg-white/95 rounded-3xl p-5 sm:p-6 shadow-xl border-4 border-amber-300 space-y-4">
+          <div class="flex items-center justify-between pb-3 border-b-2 border-amber-100 flex-wrap gap-2">
+            <div>
+              <h3 id="features-header-title" class="text-lg sm:text-2xl font-black text-emerald-950 flex items-center gap-2">
+                <span>✨</span>
+                <span id="features-header-title-text">5 Keistimewaan Buku Digital Dunia Haiwan</span>
+              </h3>
+              <p id="features-header-subtitle" class="text-xs sm:text-sm text-slate-600 font-semibold mt-0.5 readable-text">
+                Direka khas untuk murid Tahun 1 dengan warna alam semula jadi, tulisan besar dan animasi ceria!
+              </p>
+            </div>
+            <span id="version-badge-text" class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-900 text-xs font-black border border-emerald-300">
+              Edisi Tahun 1 Interaktif
+            </span>
+          </div>
+
+          <!-- Feature Cards Grid (5 Cards) -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            
+            <!-- FEATURE 1: GURU MAYA RIMBA -->
+            <div class="rounded-2xl p-4 bg-gradient-to-br from-emerald-50 via-green-50 to-white border-2 border-emerald-300 shadow-sm hover:shadow-md hover:border-emerald-500 transition-all flex flex-col justify-between group">
+              <div class="space-y-2.5">
+                <div class="flex items-center justify-between">
+                  <div class="w-12 h-12 rounded-2xl bg-amber-100 border-2 border-amber-400 flex items-center justify-center text-3xl shadow-xs group-hover:scale-110 transition-all">
+                    🦉
+                  </div>
+                  <span id="feat-1-badge" class="px-2 py-0.5 rounded-full bg-emerald-200 text-emerald-950 text-[11px] font-black">
+                    Ciri 1 • Guru Maya
+                  </span>
+                </div>
+                <h4 id="feat-1-title" class="text-base sm:text-lg font-extrabold text-emerald-950">
+                  Cikgu Rimba Digital
+                </h4>
+                <p id="feat-1-desc" class="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium readable-text">
+                  Burung Hantu Bijak (Cikgu Rimba) menemani murid meneroka 7 unit Dunia Haiwan dengan bimbingan langkah demi langkah serta galakan bintang!
+                </p>
+              </div>
+              <div class="mt-3 pt-2.5 border-t border-emerald-100 flex items-center justify-between">
+                <span id="feat-1-tag" class="text-xs font-bold text-emerald-800">Sentiasa Menemani</span>
+                <button onclick="playWelcomeAudio()" class="px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs shadow-2xs flex items-center gap-1">
+                  <span>🔊</span> <span id="feat-1-btn-text">Dengar Suara</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- FEATURE 2: 7 UNIT LENGKAP & HABITAT -->
+            <div class="rounded-2xl p-4 bg-gradient-to-br from-sky-50 via-blue-50 to-white border-2 border-sky-300 shadow-sm hover:shadow-md hover:border-sky-500 transition-all flex flex-col justify-between group">
+              <div class="space-y-2.5">
+                <div class="flex items-center justify-between">
+                  <div class="w-12 h-12 rounded-2xl bg-sky-100 border-2 border-sky-400 flex items-center justify-center text-3xl shadow-xs group-hover:scale-110 transition-all">
+                    🏞️
+                  </div>
+                  <span id="feat-2-badge" class="px-2 py-0.5 rounded-full bg-sky-200 text-sky-950 text-[11px] font-black">
+                    Ciri 2 • Kenali Habitat
+                  </span>
+                </div>
+                <h4 id="feat-2-title" class="text-base sm:text-lg font-extrabold text-sky-950">
+                  Darat, Air &amp; Udara
+                </h4>
+                <p id="feat-2-desc" class="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium readable-text">
+                  Pelajari tempat tinggal, makanan (herbivor, karnivor, omnivor) dan kitaran hidup haiwan dengan kad bergambar besar dan mudah dibaca!
+                </p>
+              </div>
+              <div class="mt-3 pt-2.5 border-t border-sky-100 flex items-center justify-between">
+                <div class="flex items-center gap-1.5 text-lg">
+                  <span class="px-2 py-0.5 rounded-lg bg-emerald-100 border border-emerald-300">🐘</span>
+                  <span class="px-2 py-0.5 rounded-lg bg-sky-100 border border-sky-300">🐬</span>
+                  <span class="px-2 py-0.5 rounded-lg bg-amber-100 border border-amber-300">🦅</span>
+                </div>
+                <span id="feat-2-tag" class="text-xs font-black text-sky-900 bg-sky-100 px-2.5 py-0.5 rounded-full">
+                  3 Habitat Utama 🌍
+                </span>
+              </div>
+            </div>
+
+            <!-- FEATURE 3: AUDIO BUNYI & SEBUTAN NAMA HAIWAN -->
+            <div class="rounded-2xl p-4 bg-gradient-to-br from-amber-50 via-yellow-50 to-white border-2 border-amber-300 shadow-sm hover:shadow-md hover:border-amber-500 transition-all flex flex-col justify-between group">
+              <div class="space-y-2.5">
+                <div class="flex items-center justify-between">
+                  <div class="w-12 h-12 rounded-2xl bg-amber-100 border-2 border-amber-400 flex items-center justify-center text-3xl shadow-xs group-hover:scale-110 transition-all">
+                    🔊
+                  </div>
+                  <span id="feat-3-badge" class="px-2 py-0.5 rounded-full bg-amber-200 text-amber-950 text-[11px] font-black">
+                    Ciri 3 • Audio Interaktif
+                  </span>
+                </div>
+                <h4 id="feat-3-title" class="text-base sm:text-lg font-extrabold text-amber-950">
+                  Bunyi &amp; Sebutan Nama Haiwan
+                </h4>
+                <p id="feat-3-desc" class="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium readable-text">
+                  Tekan butang audio untuk mendengar bunyi kucing, lembu, ayam, kambing dan anjing serta sebutan nama setiap haiwan dengan jelas!
+                </p>
+              </div>
+              <div class="mt-3 pt-2.5 border-t border-amber-100 flex items-center justify-between">
+                <span id="feat-3-tag" class="text-xs font-bold text-amber-800">Uji Bunyi Kucing</span>
+                <button onclick="playAnimalSound('kucing'); sebutPerkataan('Kucing, meow!')" class="px-3 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-extrabold text-xs shadow-2xs flex items-center gap-1">
+                  <span>🐱</span> <span id="feat-3-btn-text">Meow!</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- FEATURE 4: ANIMASI PERGERAKAN HAIWAN -->
+            <div class="rounded-2xl p-4 bg-gradient-to-br from-yellow-50 via-amber-50 to-white border-2 border-amber-600/40 shadow-sm hover:shadow-md hover:border-amber-600 transition-all flex flex-col justify-between group">
+              <div class="space-y-2.5">
+                <div class="flex items-center justify-between">
+                  <div class="w-12 h-12 rounded-2xl bg-amber-100 border-2 border-amber-400 flex items-center justify-center text-3xl shadow-xs group-hover:scale-110 transition-all">
+                    🦋
+                  </div>
+                  <span id="feat-4-badge" class="px-2 py-0.5 rounded-full bg-amber-200 text-amber-950 text-[11px] font-black">
+                    Ciri 4 • Animasi Gerak
+                  </span>
+                </div>
+                <h4 id="feat-4-title" class="text-base sm:text-lg font-extrabold text-amber-950">
+                  Animasi Pergerakan Haiwan
+                </h4>
+                <p id="feat-4-desc" class="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium readable-text">
+                  Lihat cara haiwan bergerak! Tekan ikon haiwan di bawah untuk melihat katak melompat, rama-rama terbang dan ikan berenang!
+                </p>
+              </div>
+              <!-- Interactive Mini Animal Movement Demo -->
+              <div class="mt-3 pt-2.5 border-t border-amber-200 flex items-center justify-between">
+                <div class="flex items-center gap-1.5">
+                  <button onclick="triggerCardAnim(this, 'anim-hop'); sebutPerkataan('Katak melompat')" class="w-9 h-9 rounded-xl bg-white border-2 border-emerald-400 text-xl flex items-center justify-center hover:scale-110 transition-all shadow-2xs" title="Katak melompat!">
+                    🐸
+                  </button>
+                  <button onclick="triggerCardAnim(this, 'anim-fly'); sebutPerkataan('Rama-rama terbang')" class="w-9 h-9 rounded-xl bg-white border-2 border-amber-400 text-xl flex items-center justify-center hover:scale-110 transition-all shadow-2xs" title="Rama-rama terbang!">
+                    🦋
+                  </button>
+                  <button onclick="triggerCardAnim(this, 'anim-swim'); sebutPerkataan('Ikan berenang')" class="w-9 h-9 rounded-xl bg-white border-2 border-sky-400 text-xl flex items-center justify-center hover:scale-110 transition-all shadow-2xs" title="Ikan berenang!">
+                    🐠
+                  </button>
+                </div>
+                <span id="feat-4-tag" class="text-xs font-bold text-amber-900">Tekan Ikon 👆</span>
+              </div>
+            </div>
+
+            <!-- FEATURE 5: AKTIVITI INTERAKTIF, KUIZ & LINK PDF -->
+            <div class="rounded-2xl p-4 bg-gradient-to-br from-lime-50 via-emerald-50 to-sky-50 border-2 border-lime-400 shadow-sm hover:shadow-md hover:border-lime-600 transition-all flex flex-col justify-between group md:col-span-2 lg:col-span-2">
+              <div class="space-y-2.5">
+                <div class="flex items-center justify-between flex-wrap gap-2">
+                  <div class="flex items-center gap-2">
+                    <div class="w-12 h-12 rounded-2xl bg-indigo-100 border-2 border-indigo-300 flex items-center justify-center text-3xl shadow-xs group-hover:scale-110 transition-all">
+                      ⭐
+                    </div>
+                    <div class="w-12 h-12 rounded-2xl bg-lime-100 border-2 border-lime-400 flex items-center justify-center text-3xl shadow-xs group-hover:scale-110 transition-all">
+                      🧩
+                    </div>
+                    <div class="w-12 h-12 rounded-2xl bg-sky-100 border-2 border-sky-300 flex items-center justify-center text-3xl shadow-xs group-hover:scale-110 transition-all">
+                      📖
+                    </div>
+                  </div>
+                  <span id="feat-5-badge" class="px-2.5 py-0.5 rounded-full bg-lime-200 text-lime-950 text-[11px] font-black">
+                    Ciri 5 • 5 Aktiviti &amp; Buku PDF
+                  </span>
+                </div>
+                <h4 id="feat-5-title" class="text-base sm:text-lg font-extrabold text-emerald-950">
+                  Permainan Interaktif, Kuiz Bermarkah &amp; Rujukan Buku PDF
+                </h4>
+                <p id="feat-5-desc" class="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium readable-text">
+                  Padankan gambar dengan nama, teka bunyi haiwan, kenal pasti &amp; kumpulkan haiwan mengikut habitat, jawab kuiz pilihan jawapan dengan paparan markah, serta buka buku bergambar haiwan (IMG_3425.pdf)!
+                </p>
+              </div>
+              <div class="mt-3 pt-2.5 border-t border-lime-200 flex items-center justify-between flex-wrap gap-2">
+                <span id="feat-5-tag" class="text-xs font-bold text-emerald-900">🧩 Padanan • 🔊 Teka Bunyi • 🧺 Habitat • ⭐ Markah Kuiz</span>
+                <div class="flex items-center gap-2">
+                  <a href="IMG_3425.pdf" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-xs shadow-2xs flex items-center gap-1">
+                    <span>📄</span> <span>Buku PDF</span>
+                  </a>
+                  <button onclick="switchTab('kuiz')" class="px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-xs shadow-2xs flex items-center gap-1">
+                    <span id="feat-5-btn-text">Cuba Kuiz</span> <span>➡️</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- QUICK EXPLORATION GATEWAY: CADANGAN RUPA BUKU DIGITAL -->
+        <div class="bg-gradient-to-r from-emerald-100 via-yellow-50 to-sky-100 rounded-3xl p-5 sm:p-6 border-4 border-emerald-400 shadow-xl space-y-4 text-center">
+          <div>
+            <h3 id="portal-header-title" class="text-lg sm:text-2xl font-black text-emerald-950 flex items-center justify-center gap-2">
+              <span>🚀</span>
+              <span id="portal-header-title-text">Terokai Bahagian Buku Digital Dunia Haiwan</span>
+            </h3>
+            <p id="portal-header-subtitle" class="text-xs sm:text-sm text-emerald-900 font-bold mt-0.5 readable-text">
+              Pilih mana-mana bahagian di bawah untuk memulakan pembelajaran &amp; permainan:
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
+            <!-- Portal 1: 7 Unit Haiwan -->
+            <button onclick="switchTab('tilawah')" class="btn-3d p-3.5 rounded-2xl bg-white border-2 border-emerald-400 hover:border-emerald-600 hover:bg-emerald-50 hover:scale-105 active:scale-95 transition-all text-center flex flex-col items-center justify-center gap-1 shadow-sm group">
+              <span class="text-4xl group-hover:scale-110 transition-all">📚</span>
+              <span id="portal-btn-1-title" class="text-sm font-black text-emerald-950">7 Unit Haiwan</span>
+              <span id="portal-btn-1-desc" class="text-[11px] text-emerald-700 font-bold">Unit 1 – Unit 7</span>
+            </button>
+
+            <!-- Portal 2: Kenali Habitat -->
+            <button onclick="switchTab('bacaan')" class="btn-3d p-3.5 rounded-2xl bg-white border-2 border-sky-400 hover:border-sky-600 hover:bg-sky-50 hover:scale-105 active:scale-95 transition-all text-center flex flex-col items-center justify-center gap-1 shadow-sm group">
+              <span class="text-4xl group-hover:scale-110 transition-all">🏞️</span>
+              <span id="portal-btn-2-title" class="text-sm font-black text-sky-950">Kenali Habitat</span>
+              <span id="portal-btn-2-desc" class="text-[11px] text-sky-700 font-bold">Darat, Air &amp; Udara</span>
+            </button>
+
+            <!-- Portal 3: Bunyi & Gerak -->
+            <button onclick="switchTab('hafazan')" class="btn-3d p-3.5 rounded-2xl bg-white border-2 border-amber-400 hover:border-amber-600 hover:bg-amber-50 hover:scale-105 active:scale-95 transition-all text-center flex flex-col items-center justify-center gap-1 shadow-sm group">
+              <span class="text-4xl group-hover:scale-110 transition-all">🔊</span>
+              <span id="portal-btn-3-title" class="text-sm font-black text-amber-950">Teka Bunyi</span>
+              <span id="portal-btn-3-desc" class="text-[11px] text-amber-700 font-bold">Bunyi &amp; Gerak</span>
+            </button>
+
+            <!-- Portal 4: Makanan & Kitaran -->
+            <button onclick="switchTab('kefahaman')" class="btn-3d p-3.5 rounded-2xl bg-white border-2 border-amber-700/60 hover:border-amber-800 hover:bg-amber-50 hover:scale-105 active:scale-95 transition-all text-center flex flex-col items-center justify-center gap-1 shadow-sm group">
+              <span class="text-4xl group-hover:scale-110 transition-all">🥗</span>
+              <span id="portal-btn-4-title" class="text-sm font-black text-amber-950">Makanan &amp; Hidup</span>
+              <span id="portal-btn-4-desc" class="text-[11px] text-amber-800 font-bold">Diet &amp; Kitaran</span>
+            </button>
+
+            <!-- Portal 5: Aktiviti Padankan & Kumpul -->
+            <button onclick="switchTab('dusun')" class="btn-3d p-3.5 rounded-2xl bg-white border-2 border-lime-500 hover:border-lime-700 hover:bg-lime-50 hover:scale-105 active:scale-95 transition-all text-center flex flex-col items-center justify-center gap-1 shadow-sm group">
+              <span class="text-4xl group-hover:scale-110 transition-all">🧺</span>
+              <span id="portal-btn-5-title" class="text-sm font-black text-lime-950">Kumpul Habitat</span>
+              <span id="portal-btn-5-desc" class="text-[11px] text-lime-700 font-bold">Hantar ke Rumah</span>
+            </button>
+
+            <!-- Portal 6: Kuiz Bintang -->
+            <button onclick="switchTab('kuiz')" class="btn-3d p-3.5 rounded-2xl bg-white border-2 border-indigo-400 hover:border-indigo-600 hover:bg-indigo-50 hover:scale-105 active:scale-95 transition-all text-center flex flex-col items-center justify-center gap-1 shadow-sm group">
+              <span class="text-4xl group-hover:scale-110 transition-all">⭐</span>
+              <span id="portal-btn-6-title" class="text-sm font-black text-indigo-950">Kuiz Bintang</span>
+              <span id="portal-btn-6-desc" class="text-[11px] text-indigo-700 font-bold">Uji Pengetahuan</span>
+            </button>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ======================================================== -->
+      <!-- TAB 1: 7 UNIT DUNIA HAIWAN (UNIT 1 - UNIT 7 LENGKAP)      -->
+      <!-- ======================================================== -->
+      <section id="content-tilawah" class="tab-content hidden space-y-4">
+        <!-- Unit Selection Ribbon -->
+        <div class="bg-white/95 rounded-3xl p-4 shadow-xl border-4 border-emerald-300">
+          <div class="pb-3 mb-3 border-b-2 border-emerald-100 flex items-center justify-between flex-wrap gap-2">
+            <span id="ribbon-unit-heading" class="text-sm sm:text-base font-extrabold text-emerald-950 flex items-center gap-1.5">
+              <span>🌿</span> Terokai 7 Unit Pembelajaran Dunia Haiwan:
+            </span>
+            <a href="IMG_3425.pdf" target="_blank" rel="noopener noreferrer" class="text-xs font-extrabold text-sky-700 hover:text-sky-900 bg-sky-50 px-3 py-1 rounded-full border border-sky-300">
+              📖 Rujukan Buku PDF
+            </a>
+          </div>
+
+          <div class="grid grid-cols-4 sm:grid-cols-7 gap-1.5 sm:gap-2">
+            <button onclick="loadTilawahUnit(1)" id="btn-unit-1" class="unit-btn px-2 py-2.5 rounded-2xl font-extrabold text-xs sm:text-sm transition-all bg-emerald-600 text-white shadow-md">
+              Unit 1
+            </button>
+            <button onclick="loadTilawahUnit(2)" id="btn-unit-2" class="unit-btn px-2 py-2.5 rounded-2xl font-extrabold text-xs sm:text-sm transition-all bg-emerald-50 text-emerald-900 border border-emerald-300 hover:bg-emerald-100">
+              Unit 2
+            </button>
+            <button onclick="loadTilawahUnit(3)" id="btn-unit-3" class="unit-btn px-2 py-2.5 rounded-2xl font-extrabold text-xs sm:text-sm transition-all bg-emerald-50 text-emerald-900 border border-emerald-300 hover:bg-emerald-100">
+              Unit 3
+            </button>
+            <button onclick="loadTilawahUnit(4)" id="btn-unit-4" class="unit-btn px-2 py-2.5 rounded-2xl font-extrabold text-xs sm:text-sm transition-all bg-emerald-50 text-emerald-900 border border-emerald-300 hover:bg-emerald-100">
+              Unit 4
+            </button>
+            <button onclick="loadTilawahUnit(5)" id="btn-unit-5" class="unit-btn px-2 py-2.5 rounded-2xl font-extrabold text-xs sm:text-sm transition-all bg-emerald-50 text-emerald-900 border border-emerald-300 hover:bg-emerald-100">
+              Unit 5
+            </button>
+            <button onclick="loadTilawahUnit(6)" id="btn-unit-6" class="unit-btn px-2 py-2.5 rounded-2xl font-extrabold text-xs sm:text-sm transition-all bg-emerald-50 text-emerald-900 border border-emerald-300 hover:bg-emerald-100">
+              Unit 6
+            </button>
+            <button onclick="loadTilawahUnit(7)" id="btn-unit-7" class="unit-btn px-2 py-2.5 rounded-2xl font-extrabold text-xs sm:text-sm transition-all bg-emerald-50 text-emerald-900 border border-emerald-300 hover:bg-emerald-100">
+              Unit 7
+            </button>
+          </div>
+        </div>
+
+        <!-- Unit Active Content Stage -->
+        <div class="bg-white/95 rounded-3xl p-5 sm:p-6 shadow-xl border-4 border-emerald-400">
+          <div class="flex items-center justify-between pb-3 mb-4 border-b-2 border-emerald-100 flex-wrap gap-2">
+            <h3 id="tilawah-active-title" class="text-lg sm:text-xl font-black text-emerald-950 flex items-center gap-2">
+              Unit 1: Mengenali Haiwan
+            </h3>
+            <span id="tilawah-audio-hint" class="text-xs font-extrabold text-amber-800 bg-amber-100 px-3 py-1 rounded-full border border-amber-300">
+              🔊 Klik kad untuk bunyi &amp; animasi!
+            </span>
+          </div>
+
+          <div id="tilawah-stage-content">
+            <!-- Dynamically populated by loadTilawahUnit() -->
+          </div>
+
+          <!-- Unit Prev / Next Navigation Buttons -->
+          <div class="mt-6 pt-4 border-t-2 border-emerald-100 flex items-center justify-between gap-2">
+            <button onclick="prevUnit()" id="btn-unit-prev" class="btn-3d px-4 py-2.5 rounded-2xl bg-amber-100 hover:bg-amber-200 text-amber-950 border-2 border-amber-400 font-extrabold text-xs sm:text-sm flex items-center gap-1.5">
+              <span>⬅️</span> <span>Unit Sebelumnya</span>
+            </button>
+            <span id="unit-step-badge" class="text-xs sm:text-sm font-black text-emerald-800 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
+              Unit 1 / 7
+            </span>
+            <button onclick="nextUnit()" id="btn-unit-next" class="btn-3d px-4 py-2.5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white border-2 border-emerald-700 font-extrabold text-xs sm:text-sm flex items-center gap-1.5">
+              <span>Unit Seterusnya</span> <span>➡️</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================== -->
+      <!-- TAB 2: KENALI HABITAT & PADANKAN GAMBAR                   -->
+      <!-- ======================================================== -->
+      <section id="content-bacaan" class="tab-content hidden space-y-4">
+        <div class="bg-white/95 rounded-3xl p-4 sm:p-6 shadow-xl border-4 border-sky-300">
+          <!-- Header with Theme & Sub-tabs -->
+          <div class="flex flex-col md:flex-row items-center justify-between gap-3 pb-4 border-b-2 border-sky-100">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="text-3xl">🏞️</span>
+                <h2 id="bacaan-main-title" class="text-lg sm:text-2xl font-black text-sky-950">
+                  Kenali Habitat Haiwan &amp; Aktiviti Padanan
+                </h2>
+              </div>
+              <p id="bacaan-main-subtitle" class="text-xs sm:text-sm text-sky-800 font-semibold mt-0.5 readable-text">
+                Terokai habitat Darat, Air &amp; Udara, mainkan permainan Padankan Gambar serta Kenal Pasti Habitat!
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2">
+              <!-- Sub Habitat / Aktiviti Switcher -->
+              <div class="flex flex-wrap items-center gap-1 bg-sky-50 p-1.5 rounded-2xl border-2 border-sky-300">
+                <button onclick="switchBacaanSub('darat')" id="btn-bacaan-darat" class="bacaan-sub-btn px-3 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold transition-all bg-emerald-600 text-white shadow-sm">
+                  🌳 Darat
+                </button>
+                <button onclick="switchBacaanSub('air')" id="btn-bacaan-air" class="bacaan-sub-btn px-3 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold transition-all text-slate-700 hover:bg-white">
+                  🌊 Air
+                </button>
+                <button onclick="switchBacaanSub('udara')" id="btn-bacaan-udara" class="bacaan-sub-btn px-3 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold transition-all text-slate-700 hover:bg-white">
+                  ☁️ Udara
+                </button>
+                <button onclick="switchBacaanSub('padankan')" id="btn-bacaan-padankan" class="bacaan-sub-btn px-3 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold transition-all text-slate-700 hover:bg-white flex items-center gap-1">
+                  <span>🧩</span> Padankan Haiwan
+                </button>
+                <button onclick="switchBacaanSub('kenalhabitat')" id="btn-bacaan-kenalhabitat" class="bacaan-sub-btn px-3 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold transition-all text-slate-700 hover:bg-white flex items-center gap-1">
+                  <span>🗺️</span> Teka Habitat
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dynamic Stage for Habitat & Padankan -->
+          <div id="bacaan-stage-content" class="mt-4">
+            <!-- Dynamically populated by switchBacaanSub() -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================== -->
+      <!-- TAB 3: BUNYI HAIWAN, TEKA BUNYI & PERGERAKAN              -->
+      <!-- ======================================================== -->
+      <section id="content-hafazan" class="tab-content hidden space-y-4">
+        <div class="bg-white/95 rounded-3xl p-4 sm:p-6 shadow-xl border-4 border-amber-300">
+          <!-- Header & Controls -->
+          <div class="flex flex-col sm:flex-row items-center justify-between gap-3 pb-4 border-b-2 border-amber-100">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="text-3xl">🔊</span>
+                <h2 id="hafazan-main-title" class="text-lg sm:text-2xl font-black text-amber-950">
+                  Bunyi &amp; Pergerakan Haiwan
+                </h2>
+              </div>
+              <p id="hafazan-main-subtitle" class="text-xs sm:text-sm text-amber-800 font-semibold mt-0.5 readable-text">
+                Dengar bunyi haiwan, teka bunyi misteri dan lihat animasi pergerakan haiwan!
+              </p>
+            </div>
+
+            <!-- Category Selector & Hide Name Toggle -->
+            <div class="flex flex-wrap items-center gap-2">
+              <select id="kids-hafazan-select" onchange="renderKidsHafazan()" class="text-xs sm:text-sm font-extrabold px-3 py-2 rounded-xl border-2 border-amber-400 bg-amber-50 text-amber-950 shadow-sm focus:outline-none">
+                <option value="semua">🐾 Semua Haiwan (Bunyi &amp; Gerak)</option>
+                <option value="ladang">🏡 Haiwan Jinak &amp; Ladang</option>
+                <option value="hutan">🌿 Haiwan Hutan &amp; Alam</option>
+              </select>
+              <button onclick="togglePeekEye()" id="btn-peek-eye" class="btn-3d px-3 py-2 rounded-xl bg-sky-600 text-white font-extrabold text-xs sm:text-sm shadow-sm flex items-center gap-1">
+                <span>🙈</span> <span id="label-peek-eye">Tutup Nama</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- AKTIVITI 4: TEKA BUNYI HAIWAN -->
+          <div id="teka-bunyi-box" class="mt-4 bg-gradient-to-r from-amber-50 via-yellow-50 to-emerald-50 p-4 sm:p-5 rounded-3xl border-3 border-amber-400 shadow-sm space-y-3">
+            <!-- Dynamically populated by renderTekaBunyiGame() -->
+          </div>
+
+          <!-- Method Banner -->
+          <div id="hafazan-method-banner" class="mt-4 bg-gradient-to-r from-emerald-50 to-sky-50 p-3 rounded-2xl border-2 border-emerald-200 text-xs sm:text-sm text-emerald-950 font-bold flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="text-2xl">🎵</span>
+              <span id="hafazan-method-desc">Kad Bunyi &amp; Gerak: Tekan "Dengar Bunyi" untuk dengar suara haiwan, atau tekan "Gerak!" untuk lihat animasi haiwan bergerak!</span>
+            </div>
+            <span id="hafazan-repeat-badge" class="bg-amber-600 text-white text-xs px-3 py-0.5 rounded-full whitespace-nowrap">Audio + Animasi</span>
+          </div>
+
+          <!-- Comic Dialogue Container -->
+          <div id="hafazan-comic-container" class="mt-3"></div>
+
+          <!-- Animal Sound & Movement Cards Container -->
+          <div id="kids-hafazan-verses" class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-3.5">
+            <!-- Injected by renderKidsHafazan() -->
+          </div>
+
+          <!-- 3 Tip Card -->
+          <div id="hafazan-latihan-card" class="mt-6 bg-amber-50 rounded-2xl p-4 border-2 border-amber-300 shadow-sm">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="text-2xl">🦜</span>
+              <h4 id="latihan-hafazan-title" class="font-extrabold text-amber-950 text-sm sm:text-base">
+                3 Langkah Mengenal Bunyi &amp; Gerak Haiwan
+              </h4>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs sm:text-sm text-slate-800">
+              <div class="bg-white p-3 rounded-xl border border-amber-200 flex items-start gap-2 shadow-xs">
+                <span class="font-extrabold text-amber-600 text-base">1.</span>
+                <span id="step-hafazan-1">Dengar bunyi haiwan dan tiru bunyi tersebut bersama rakan atau ibu bapa.</span>
+              </div>
+              <div class="bg-white p-3 rounded-xl border border-amber-200 flex items-start gap-2 shadow-xs">
+                <span class="font-extrabold text-amber-600 text-base">2.</span>
+                <span id="step-hafazan-2">Sebut nama haiwan dengan jelas selepas menekan butang sebutan.</span>
+              </div>
+              <div class="bg-white p-3 rounded-xl border border-amber-200 flex items-start gap-2 shadow-xs">
+                <span class="font-extrabold text-amber-600 text-base">3.</span>
+                <span id="step-hafazan-3">Perhatikan cara haiwan bergerak seperti melompat, terbang dan berenang!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================== -->
+      <!-- TAB 4: MAKANAN HAIWAN & KITARAN HIDUP                     -->
+      <!-- ======================================================== -->
+      <section id="content-kefahaman" class="tab-content hidden space-y-4">
+        <div class="bg-white/95 rounded-3xl p-5 sm:p-6 shadow-xl border-4 border-amber-700/40">
+          <!-- Header & Mascot Giraffe Banner -->
+          <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pb-4 border-b-2 border-amber-100">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="text-3xl">🦒</span>
+                <h2 id="kef-main-title" class="text-lg sm:text-2xl font-black text-amber-950">
+                  Makanan Haiwan &amp; Kitaran Hidup
+                </h2>
+              </div>
+              <p id="kef-main-subtitle" class="text-xs sm:text-sm text-amber-800 font-semibold mt-0.5 readable-text">
+                Kenali kumpulan haiwan Herbivor, Karnivor, Omnivor serta kitaran hidup ayam, rama-rama &amp; katak!
+              </p>
+            </div>
+
+            <!-- Topic Switcher Buttons -->
+            <div class="flex flex-wrap items-center gap-1.5 bg-amber-50 p-1.5 rounded-2xl border-2 border-amber-300">
+              <button onclick="switchKefahamanSurah('herbivor')" id="kef-btn-herbivor" class="kef-filter-btn px-3 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold bg-emerald-600 text-white shadow-sm">
+                🌿 Herbivor
+              </button>
+              <button onclick="switchKefahamanSurah('karnivor')" id="kef-btn-karnivor" class="kef-filter-btn px-3 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold bg-white text-slate-700 hover:bg-amber-100">
+                🥩 Karnivor
+              </button>
+              <button onclick="switchKefahamanSurah('omnivor')" id="kef-btn-omnivor" class="kef-filter-btn px-3 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold bg-white text-slate-700 hover:bg-amber-100">
+                🍽️ Omnivor
+              </button>
+              <button onclick="switchKefahamanSurah('kitaran')" id="kef-btn-kitaran" class="kef-filter-btn px-3 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold bg-white text-slate-700 hover:bg-amber-100">
+                🔄 Kitaran Hidup
+              </button>
+            </div>
+          </div>
+
+          <!-- Active Topic Details Grid -->
+          <div class="mt-4 grid grid-cols-1 lg:grid-cols-12 gap-5">
+            <!-- Left Column: Cards -->
+            <div class="lg:col-span-7 space-y-3">
+              <div id="kef-card-banner" class="flex items-center justify-between bg-emerald-100/80 p-3 rounded-2xl border border-emerald-200">
+                <span id="kef-section-label" class="text-xs sm:text-sm font-extrabold text-emerald-950">Contoh Haiwan &amp; Penjelasan:</span>
+                <span id="kef-badge" class="text-xs font-extrabold text-emerald-800 bg-white px-2.5 py-0.5 rounded-full shadow-sm">Pemakan Tumbuhan</span>
+              </div>
+              <div id="kef-verses-stream" class="space-y-2.5 max-h-[500px] overflow-y-auto pr-1">
+                <!-- Injected by switchKefahamanSurah() -->
+              </div>
+            </div>
+
+            <!-- Right Column: Penerangan, Contoh Makanan & Rujukan PDF -->
+            <div class="lg:col-span-5 space-y-3">
+              <!-- Penerangan -->
+              <div id="kef-card-latar" class="p-4 rounded-2xl bg-gradient-to-tr from-sky-50 to-emerald-50 border-2 border-sky-200 shadow-sm">
+                <h4 id="kef-latar-heading" class="text-sm font-extrabold text-sky-950 flex items-center gap-1.5">
+                  <span>🏛️</span> Apakah Maksudnya?
+                </h4>
+                <p id="kef-latar" class="text-xs sm:text-sm text-slate-700 mt-1.5 leading-relaxed font-medium readable-text">
+                  <!-- Dynamically populated -->
+                </p>
+              </div>
+
+              <!-- Ciri & Makanan -->
+              <div id="kef-card-inti" class="p-4 rounded-2xl bg-gradient-to-tr from-amber-50 to-yellow-50 border-2 border-amber-300 shadow-sm">
+                <h4 id="kef-inti-heading" class="text-sm font-extrabold text-amber-950 flex items-center gap-1.5">
+                  <span>📜</span> Ciri-Ciri &amp; Fakta Penting
+                </h4>
+                <ul id="kef-inti" class="list-disc list-inside text-xs sm:text-sm text-slate-700 mt-1.5 space-y-1 font-medium readable-text">
+                  <!-- Dynamically populated -->
+                </ul>
+              </div>
+
+              <!-- Fakta dari Buku PDF -->
+              <div id="kef-card-pengajaran" class="p-4 rounded-2xl bg-gradient-to-tr from-emerald-50 to-lime-50 border-2 border-emerald-300 shadow-sm">
+                <h4 id="kef-pengajaran-heading" class="text-sm font-extrabold text-emerald-950 flex items-center gap-1.5">
+                  <span>🌱</span> Tahukah Kamu? &amp; Nilai Murni
+                </h4>
+                <ul id="kef-pengajaran" class="list-disc list-inside text-xs sm:text-sm text-slate-700 mt-1.5 space-y-1 font-medium readable-text">
+                  <!-- Dynamically populated -->
+                </ul>
+                <div class="mt-3 pt-2 border-t border-emerald-200">
+                  <a href="IMG_3425.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-sky-700 hover:text-sky-900 underline">
+                    <span>📖</span> Lihat Fakta Bergambar dalam Buku Haiwan (IMG_3425.pdf)
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================== -->
+      <!-- TAB 5: KUMPUL HAIWAN MENGIKUT HABITAT (AKTIVITI 5)        -->
+      <!-- ======================================================== -->
+      <section id="content-dusun" class="tab-content hidden space-y-4">
+        <div class="bg-white/95 rounded-3xl p-5 sm:p-6 shadow-xl border-4 border-lime-400">
+          <div class="flex flex-col sm:flex-row items-center justify-between gap-3 pb-4 border-b-2 border-lime-200">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="text-3xl">🧺</span>
+                <h2 id="dusun-main-title" class="text-lg sm:text-2xl font-black text-lime-950">
+                  Permainan Kumpul Haiwan Mengikut Habitat
+                </h2>
+              </div>
+              <p id="dusun-main-subtitle" class="text-xs sm:text-sm text-lime-800 font-semibold mt-0.5 readable-text">
+                Pilih satu haiwan di sebelah kiri, kemudian hantarkannya ke habitat yang betul (Darat, Air atau Udara)!
+              </p>
+            </div>
+            
+            <div class="flex items-center gap-2 bg-lime-100 px-3.5 py-2 rounded-2xl border-2 border-lime-500">
+              <span class="text-2xl">🏡</span>
+              <div class="text-left">
+                <span id="orchard-plucked-count" class="text-base font-black text-lime-950 leading-none block">0 / 12</span>
+                <span id="label-basket" class="text-[10px] font-bold text-lime-800 leading-none block">Sudah Pulang</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Animals Grid & Habitat Basket Inspector -->
+          <div class="mt-4 grid grid-cols-1 md:grid-cols-12 gap-5">
+            <!-- Left: Grid of 12 Animals -->
+            <div class="md:col-span-7">
+              <h3 id="orchard-grid-title" class="text-xs sm:text-sm font-extrabold text-slate-700 mb-2.5 flex items-center gap-1.5">
+                <span>🐾</span> <span id="orchard-grid-title-text">Pilih Haiwan Untuk Dihantar Pulang:</span>
+              </h3>
+              <div id="fruits-orchard-grid" class="grid grid-cols-3 sm:grid-cols-4 gap-2.5">
+                <!-- Injected by renderFruitsOrchard() -->
+              </div>
+
+              <!-- 3 Habitat Collection Progress Summary -->
+              <div class="mt-4 grid grid-cols-3 gap-2 text-center">
+                <div class="bg-emerald-50 border-2 border-emerald-300 rounded-2xl p-2">
+                  <div class="text-lg">🌳</div>
+                  <div class="text-xs font-black text-emerald-900">Darat</div>
+                  <div id="basket-darat-list" class="text-sm mt-0.5 min-h-[20px]">—</div>
+                </div>
+                <div class="bg-sky-50 border-2 border-sky-300 rounded-2xl p-2">
+                  <div class="text-lg">🌊</div>
+                  <div class="text-xs font-black text-sky-900">Air</div>
+                  <div id="basket-air-list" class="text-sm mt-0.5 min-h-[20px]">—</div>
+                </div>
+                <div class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-2">
+                  <div class="text-lg">☁️</div>
+                  <div class="text-xs font-black text-amber-900">Udara</div>
+                  <div id="basket-udara-list" class="text-sm mt-0.5 min-h-[20px]">—</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Animal Details & Choose Habitat Action -->
+            <div class="md:col-span-5">
+              <div class="h-full bg-gradient-to-b from-lime-50 via-emerald-50 to-yellow-50 rounded-2xl p-4 border-2 border-lime-400 flex flex-col justify-between shadow-sm space-y-3">
+                <div>
+                  <div class="flex items-center justify-between pb-2 border-b border-lime-200">
+                    <span id="fruit-badge" class="text-xs font-extrabold bg-emerald-600 text-white px-3 py-1 rounded-full">
+                      Haiwan Pilihan
+                    </span>
+                    <button onclick="playHarvestVoice()" class="text-xs font-extrabold bg-amber-100 hover:bg-amber-200 text-amber-950 px-2.5 py-1 rounded-xl border border-amber-300 flex items-center gap-1">
+                      <span>🔊</span> <span>Sebut</span>
+                    </button>
+                  </div>
+
+                  <div class="mt-3 text-center space-y-2">
+                    <div id="fruit-big-icon" onclick="playHarvestVoice()" class="cursor-pointer text-6xl sm:text-7xl py-2 inline-block hover:scale-110 transition-transform">🐱</div>
+                    <div id="fruit-arabic" onclick="playHarvestVoice()" class="cursor-pointer text-2xl sm:text-3xl font-black text-emerald-950 bg-white py-2 px-3 rounded-2xl border-2 border-lime-300 hover:border-emerald-500 transition-all text-center">
+                      Kucing
+                    </div>
+                    <div id="fruit-translit" class="text-xs sm:text-sm text-slate-700 font-bold">
+                      Petunjuk: Suka berjalan di halaman rumah &amp; menangkap tikus.
+                    </div>
+                  </div>
+
+                  <div class="mt-3 bg-white/90 p-3 rounded-xl border border-lime-300 text-xs sm:text-sm">
+                    <span id="fruit-tajweed" class="font-bold text-emerald-900 block leading-snug">
+                      Makanan: Ikan &amp; daging (Omnivor)
+                    </span>
+                  </div>
+
+                  <div id="habitat-game-feedback" class="hidden mt-2.5 p-2.5 rounded-xl text-xs sm:text-sm font-extrabold text-center"></div>
+                </div>
+
+                <div class="pt-3 border-t border-lime-200 space-y-2">
+                  <p class="text-xs font-black text-center text-emerald-950">Di manakah habitat haiwan ini?</p>
+                  <div class="grid grid-cols-3 gap-2">
+                    <button onclick="confirmHabitatDrop('darat')" class="btn-3d py-2.5 px-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs sm:text-sm shadow-md flex flex-col items-center justify-center gap-0.5">
+                      <span class="text-xl">🌳</span>
+                      <span>Darat</span>
+                    </button>
+                    <button onclick="confirmHabitatDrop('air')" class="btn-3d py-2.5 px-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-xs sm:text-sm shadow-md flex flex-col items-center justify-center gap-0.5">
+                      <span class="text-xl">🌊</span>
+                      <span>Air</span>
+                    </button>
+                    <button onclick="confirmHabitatDrop('udara')" class="btn-3d py-2.5 px-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-extrabold text-xs sm:text-sm shadow-md flex flex-col items-center justify-center gap-0.5">
+                      <span class="text-xl">☁️</span>
+                      <span>Udara</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================== -->
+      <!-- TAB 6: KUIZ BINTANG DUNIA HAIWAN (INTERACTIVE QUIZ)       -->
+      <!-- ======================================================== -->
+      <section id="content-kuiz" class="tab-content hidden space-y-4">
+        <div class="bg-white/95 rounded-3xl p-5 sm:p-6 shadow-xl border-4 border-indigo-300">
+          <div class="flex items-center justify-between pb-4 border-b-2 border-indigo-100 flex-wrap gap-2">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="text-3xl">⭐</span>
+                <h2 id="kuiz-main-title" class="text-lg sm:text-2xl font-black text-indigo-950">
+                  Kuiz Bintang Dunia Haiwan
+                </h2>
+              </div>
+              <p id="kuiz-main-subtitle" class="text-xs sm:text-sm text-indigo-800 font-semibold mt-0.5 readable-text">
+                Jawab semua soalan pilihan jawapan untuk melihat markah dan mengumpul bintang emas!
+              </p>
+            </div>
+
+            <div class="flex items-center gap-2 flex-wrap">
+              <span id="kuiz-score-badge" class="text-xs sm:text-sm font-black text-emerald-950 bg-emerald-100 px-3.5 py-1.5 rounded-full border-2 border-emerald-400">
+                Markah: 0 / 10
+              </span>
+              <span id="kuiz-progress-label" class="text-xs sm:text-sm font-extrabold text-indigo-900 bg-indigo-50 px-3.5 py-1.5 rounded-full border-2 border-indigo-200">
+                Soalan 1 / 10
+              </span>
+            </div>
+          </div>
+
+          <!-- Quiz Progress Bar -->
+          <div class="w-full h-3 bg-indigo-100 rounded-full overflow-hidden mt-3 border border-indigo-200">
+            <div id="kuiz-progress-bar" class="h-full bg-gradient-to-r from-emerald-500 via-sky-500 to-indigo-500 transition-all duration-300" style="width: 10%;"></div>
+          </div>
+
+          <!-- Quiz Interactive Card -->
+          <div id="quiz-interactive-box" class="mt-4 p-5 rounded-3xl bg-gradient-to-b from-indigo-50/70 via-sky-50/50 to-emerald-50/50 border-2 border-indigo-200 space-y-4">
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <span id="quiz-visual-badge" class="text-3xl sm:text-4xl">🐾</span>
+              <button onclick="speakCurrentQuizQuestion()" class="btn-3d px-3 py-1.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-amber-950 font-extrabold text-xs flex items-center gap-1">
+                <span>🔊</span> <span>Baca Soalan</span>
+              </button>
+            </div>
+
+            <h3 id="quiz-question-text" class="text-base sm:text-xl font-black text-indigo-950 leading-relaxed">
+              <!-- Dynamically populated -->
+            </h3>
+
+            <div id="quiz-options-container" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <!-- Dynamically populated options -->
+            </div>
+
+            <div id="quiz-feedback-box" class="hidden p-4 rounded-2xl text-xs sm:text-sm font-bold transition-all">
+              <!-- Feedback alert -->
+            </div>
+
+            <div class="flex items-center justify-between pt-2 gap-2">
+              <button onclick="prevQuizQuestion()" id="btn-quiz-prev" class="btn-3d px-4 py-2 rounded-2xl bg-white hover:bg-slate-100 text-slate-800 border-2 border-slate-300 font-extrabold text-xs sm:text-sm shadow-sm">
+                ⬅️ Sebelumnya
+              </button>
+              <button onclick="nextQuizQuestion()" id="btn-quiz-next" class="btn-3d px-5 py-2 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-xs sm:text-sm shadow-md">
+                Soalan Seterusnya ➡️
+              </button>
+            </div>
+          </div>
+
+          <!-- Quiz Final Score Summary (Shown after finishing all questions) -->
+          <div id="quiz-summary-box" class="hidden mt-4 p-6 rounded-3xl bg-gradient-to-br from-emerald-100 via-yellow-50 to-sky-100 border-4 border-emerald-400 text-center space-y-4">
+            <div class="text-6xl animate-bounce">🏆</div>
+            <h3 class="text-2xl sm:text-3xl font-black text-emerald-950">Tahniah! Kuiz Selesai!</h3>
+            <p id="quiz-final-score-text" class="text-lg sm:text-2xl font-black text-indigo-900">Markah Akhir Kamu: 0 / 10 (0%)</p>
+            <p id="quiz-final-remark" class="text-sm sm:text-base font-bold text-slate-700">Hebat sekali! Kamu memang Pakar Dunia Haiwan Tahun 1!</p>
+            <div class="flex justify-center gap-3 pt-2 flex-wrap">
+              <button onclick="restartQuiz()" class="btn-3d px-5 py-2.5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm shadow-md">
+                🔄 Jawab Kuiz Semula
+              </button>
+              <a href="IMG_3425.pdf" target="_blank" rel="noopener noreferrer" class="btn-3d px-5 py-2.5 rounded-2xl bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-sm shadow-md">
+                📖 Baca Buku Haiwan (PDF)
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GLOBAL PAGE NAVIGATION BAR (Seterusnya & Sebelumnya) -->
+      <div class="mt-5 bg-white/90 rounded-2xl p-3 shadow-md border-2 border-emerald-300 flex items-center justify-between gap-2">
+        <button onclick="prevPageTab()" id="btn-page-prev" class="btn-3d px-4 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border-2 border-amber-400 font-extrabold text-xs sm:text-sm flex items-center gap-1.5">
+          <span>⬅️</span> <span>Sebelumnya</span>
+        </button>
+        <span id="page-indicator-label" class="text-xs sm:text-sm font-black text-emerald-900 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-300">
+          Halaman 1 / 7 • Utama
+        </span>
+        <button onclick="nextPageTab()" id="btn-page-next" class="btn-3d px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white border-2 border-emerald-700 font-extrabold text-xs sm:text-sm flex items-center gap-1.5">
+          <span>Seterusnya</span> <span>➡️</span>
+        </button>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-6 text-center text-xs sm:text-sm text-emerald-900 font-bold pb-6 space-y-1.5">
+      <p id="footer-text">DUNIA HAIWAN: Kenali Haiwan dan Habitatnya • Buku Digital Pendidikan Murid Tahun 1</p>
+      <p>
+        <a href="IMG_3425.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/90 hover:bg-sky-50 text-sky-800 border border-sky-300 shadow-2xs transition-all">
+          <span>📖</span> <span>Pautan Buku Rujukan Bergambar Haiwan (IMG_3425.pdf)</span>
+        </a>
+      </p>
+    </footer>
+  </div>
+
+    <!-- ======================================================== -->
+    <!-- PEDAGOGICAL GUIDE: CIKGU RIMBA (BURUNG HANTU BIJAK)      -->
+    <!-- ======================================================== -->
+
+    <!-- 1. DYNAMIC TEACHING POINTER -->
+    <div id="ustazah-live-pointer" class="hidden fixed z-50 bg-white/98 rounded-3xl p-3.5 sm:p-4 shadow-2xl border-4 border-emerald-500 backdrop-blur-md select-none max-w-sm sm:max-w-md w-[92vw] sm:w-[380px] transition-all duration-300 ease-out">
+      <div class="flex items-center justify-between pb-2 border-b-2 border-emerald-100">
+        <div class="flex items-center gap-2">
+          <div class="w-9 h-9 rounded-full bg-gradient-to-tr from-amber-400 to-emerald-200 border-2 border-white shadow-sm flex items-center justify-center text-xl animate-sway relative flex-shrink-0">
+            🦉
+            <span class="absolute -top-1 -right-1 text-xs animate-wand" title="Penunjuk Cikgu Rimba">🌿</span>
+          </div>
+          <div class="min-w-0">
+            <div class="flex items-center gap-1 leading-none">
+              <span class="text-xs font-extrabold text-emerald-950 truncate" id="pointer-agent-title">Cikgu Rimba Membimbing</span>
+              <span class="text-[9px] bg-emerald-100 text-emerald-800 px-1.5 py-0.2 rounded-full font-bold flex-shrink-0" id="pointer-badge-role">Tahun 1</span>
+            </div>
+            <p id="pointer-target-label" class="text-[11px] font-bold text-amber-800 leading-tight mt-0.5 truncate">
+              Dunia Haiwan • Unit 1
+            </p>
+          </div>
+        </div>
+
+        <button onclick="dismissUstazahPointer()" class="w-7 h-7 rounded-full bg-emerald-100 hover:bg-emerald-200 text-emerald-900 flex items-center justify-center text-xs font-black transition-all flex-shrink-0" title="Tutup Bimbingan">
+          ✖
+        </button>
+      </div>
+
+      <div class="mt-2.5 bg-gradient-to-br from-emerald-50 via-yellow-50 to-sky-50 p-3 rounded-2xl border border-emerald-200 shadow-2xs space-y-2">
+        <div id="pointer-audio-waves" class="flex items-center justify-between px-1 text-emerald-800">
+          <span class="text-[10px] font-extrabold flex items-center gap-1.5">
+            <span class="text-xs">🔊</span>
+            <span id="pointer-audio-status">Membacakan Penerangan Haiwan...</span>
+          </span>
+          <div class="flex items-center gap-0.5 h-4">
+            <span class="w-1 bg-emerald-500 rounded-full wave-bar-1"></span>
+            <span class="w-1 bg-sky-500 rounded-full wave-bar-2"></span>
+            <span class="w-1 bg-amber-500 rounded-full wave-bar-3"></span>
+            <span class="w-1 bg-emerald-600 rounded-full wave-bar-4"></span>
+          </div>
+        </div>
+
+        <p id="pointer-explanation-text" class="text-xs sm:text-sm text-slate-800 font-semibold leading-relaxed">
+          "Mari kenali haiwan dan habitatnya bersama Cikgu Rimba!"
+        </p>
+      </div>
+
+      <div class="mt-2.5 flex items-center justify-between gap-1.5 pt-1">
+        <button onclick="repeatPointerAudio()" id="btn-pointer-replay" class="btn-3d flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-amber-950 text-[11px] font-extrabold shadow-2xs">
+          <span>🔁</span> <span id="label-pointer-replay">Ulang Suara</span>
+        </button>
+
+        <div class="flex items-center gap-1">
+          <button onclick="navigatePointer('prev')" id="btn-pointer-prev" class="btn-3d px-2.5 py-1.5 rounded-xl bg-white hover:bg-slate-100 text-slate-700 text-[11px] font-extrabold border border-slate-200 shadow-2xs">
+            ⏮️ <span id="label-pointer-prev" class="hidden sm:inline">Sebelum</span>
+          </button>
+          <button onclick="navigatePointer('next')" id="btn-pointer-next" class="btn-3d flex items-center gap-1 px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-extrabold shadow-2xs">
+            <span id="label-pointer-next">Seterusnya</span> <span>⏭️</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. FLOATING GUIDE BUTTON IN CORNER -->
+    <div id="ustazah-agent-container" class="ustazah-float-pos flex flex-col items-end select-none">
+      <div id="ustazah-guidance-card" class="hidden" style="display: none !important;" aria-hidden="true">
+        <audio id="ustazah-welcome-audio"></audio>
+        <span id="ustazah-name">Cikgu Rimba</span>
+        <span id="ustazah-role">Pembimbing Dunia Haiwan</span>
+        <span id="ustazah-tip-badge">Bimbingan</span>
+        <span id="label-ustazah-speak">Dengar</span>
+        <p id="ustazah-context-advice"></p>
+        <span id="label-tanya-ustazah"></span>
+        <span id="q-text-1"></span><span id="q-text-2"></span><span id="q-text-3"></span><span id="q-text-4"></span>
+        <span id="ustazah-answer-header"></span>
+        <div id="ustazah-response-box" class="hidden"><p id="ustazah-response-text"></p></div>
+        <button id="btn-listen-response"></button>
+        <span id="welcome-speech-text"></span>
+        <span id="label-welcome-badge"></span>
+        <span id="label-pause-welcome"></span>
+        <span id="label-replay-welcome"></span>
+        <span id="label-launch-tour"></span>
+        <span id="label-welcome-voice-hint"></span>
+      </div>
+
+      <button id="btn-ustazah-avatar" onclick="toggleUstazahAvatarAudio()" class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-gradient-to-tr from-emerald-500 via-amber-300 to-sky-300 border-3 border-white shadow-2xl flex items-center justify-center text-3xl hover:scale-110 active:scale-95 transition-all relative group flex-shrink-0" title="Tekan untuk dengar ucapan Cikgu Rimba!">
+        <span class="absolute inset-0 rounded-full border-2 border-emerald-500 animate-pulse-ring pointer-events-none"></span>
+        <span class="group-hover:scale-110 transition-transform">🦉</span>
+        <span id="ustazah-avatar-sound-badge" class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-emerald-600 border-2 border-white flex items-center justify-center text-[10px] text-white font-black shadow-xs transition-colors">🔊</span>
+      </button>
+
+      <span id="ustazah-teaser-title" class="hidden">Cikgu Rimba</span>
+      <span id="ustazah-teaser-text" class="hidden">Tekan sini untuk panduan Dunia Haiwan!</span>
+    </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
